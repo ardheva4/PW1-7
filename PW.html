@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Buat Form HTML</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+        table, th, td { border: 1px solid black; padding: 8px; text-align: left; }
+        form { max-width: 400px; }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input[type="text"], input[type="date"], select, textarea { width: 100%; padding: 5px; border: 1px solid black; box-sizing: border-box; }
+        .radio-group { margin-top: 5px; }
+        .radio-group input { width: auto; margin-right: 10px; }
+        button { margin-top: 20px; padding: 10px; background-color: #f0f0f0; border: 1px solid black; }
+    </style>
+</head>
+<body>
+    <!-- Header Table: Absen Mahasiswa -->
+    <h2>Absen Mahasiswa Teknik Informatika</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>NP</th>
+                <th>Nama</th>
+                <th></th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <!-- Additional empty rows to match image -->
+            <tr>
+                <td>2</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <!-- Can add more rows if needed -->
+        </tbody>
+    </table>
+
+    <!-- Form Section -->
+    <h3>1. Buat form sederhana untuk input data mahasiswa</h3>
+    <form action="#" method="post" name="formMahasiswa">
+        <h4>Form Mahasiswa</h4>
+        
+        <label for="npm">NPM:</label>
+        <input type="text" id="npm" name="npm" required>
+        
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama" required>
+        
+        <label for="pul">P.U.L:</label>
+        <input type="text" id="pul" name="pul">
+        
+        <label>Jenis Kelamin:</label>
+        <div class="radio-group">
+            <input type="radio" id="laki" name="jenis_kelamin" value="Laki-laki" required>
+            <label for="laki">Laki-laki</label><br>
+            <input type="radio" id="perempuan" name="jenis_kelamin" value="Perempuan">
+            <label for="perempuan">Perempuan</label>
+        </div>
+        
+        <label for="alamat">Alamat:</label>
+        <textarea id="alamat" name="alamat" rows="4" required></textarea>
+        
+        <label for="tempat_lahir">Tempat Lahir:</label>
+        <input type="text" id="tempat_lahir" name="tempat_lahir" required>
+        
+        <label for="tanggal_lahir">Tanggal Lahir:</label>
+        <input type="date" id="tanggal_lahir" name="tanggal_lahir" required> <!-- Using date input for modern browsers -->
+        
+        <label for="jurusan">Jurusan:</label>
+        <select id="jurusan" name="jurusan" required>
+            <option value="">Pilih Jurusan</option>
+            <option value="operasi-komputer">Operasi Komputer</option>
+            <option value="teknik-informatika">Teknik Informatika</option>
+            <option value="sistem-informasi">Sistem Informasi</option>
+            <option value="manajemen-informatika">Manajemen Informatika</option>
+        </select>
+        
+        <label for="no_telp">No Telp:</label>
+        <input type="text" id="no_telp" name="no_telp">
+        
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+</html>
